@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Regex Finder",
+    "version": "1.0",
+    "description": "Find and jump to regex-matching text on any page.",
+    "permissions": ["scripting", "activeTab"],
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": {
+        "16": "icon.png"
+      }
+    }
+  }
+  
